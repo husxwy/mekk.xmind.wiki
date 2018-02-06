@@ -1,0 +1,3 @@
+Welcome to the mekk.xmind wiki!
+
+import from https://bitbucket.org/Mekk/mekk.xmind
